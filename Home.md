@@ -10,9 +10,9 @@ Every year at the beginning of March [SCUB (Sport Club University Bolzano)](http
 # Index
 - [Purpose](#purpose)
 - [Structure](#structure)
- - [Website and registration platform](#website-and-registration-platform)
- - [[API|API]]
- - [[Android native app|Android native app]]
+ - [Registration platform](#registration-platform)
+ - [API](#api)
+ - [Android native app](#android-native-app)
 
 ---
 
@@ -21,40 +21,37 @@ The purpose of this wiki is to give support to the IT Team of future organisatio
 
 # Structure
 ## Database
-- **Users**: this collection contains all *loggable* participants. These objects do not contain event-related information, but only usernames and hashed passwords needed to login on the platform. Only *internal participants* and *contact people* have one.
--> [Example](/users/)
+- **Users**: this collection contains all *loggable* participants' object. These objects/profiles do not contain event-related information, but only usernames and hashed passwords needed to login on the platform. Only *internal participants* and *contact people* have one.
 - **Participants**: this collection contains every participant's event-related information.
 - **IDs**: this collection contains information about participants' student and personal IDs, such as images format, sizes, filenames, locations, owners' IDs, etc.
 
-## Website and registration platform
+## Registration platform
 ### Technologies
 - [Meteor Framework]()
 - [asd]()
 
 ### Sections
-- [[Homepage|Homepage]]
-- [[Admin section|Admin section]]
-- [[External section|External section]]
-- [[Participant section|Participant section]]
-
-### Homepage
-...
+- [Admin section](#admin-section)
+- [External section](#external-section)
+- [Participant section](#participant-section)
 
 ### Admin section
 #### Participants list
-![Admin List and Filters](https://www.snowdays.it/public/screenshots/admin.list1.png?static=true)
-![Admin Fields](https://www.snowdays.it/public/screenshots/admin.list1.png?static=true)
+![Admin list and filters](https://www.snowdays.it/public/screenshots/admin.list1.png?static=true)
+![Admin fields](https://www.snowdays.it/public/screenshots/admin.list1.png?static=true)
 In this section the staff can _view_, _search_, _filter_, _edit_ and _remove_ every user and participant registered on the website. Snowdays' team is composed of many smaller teams and each one of them may need to filter participants by _activities_ (Sport team), _rental_ options (Logistic team), _food allergies_ (Catering team) and so on. Moreover, it's possible to show/hide almost any field in the table.
 
 #### Add new
-![Admin Add New](https://www.snowdays.it/public/screenshots/admin.addnew.png?static=true)
-In this section the staff can create internal users or contact people. During this process both a *users* and a *participant* object is created
+![Admin add new](https://www.snowdays.it/public/screenshots/admin.addnew.png?static=true)
+In this section the staff can create internal or contact people **users**. During this process both a **user** and a **participant** profile is created. Internals and contact people login as **users** but update their **participant** profiles.
 
 #### Stats
-![Admin List](https://www.snowdays.it/public/screenshots/admin.stats.png?static=true)
+![Admin list](https://www.snowdays.it/public/screenshots/admin.stats.png?static=true)
+This section contains basic stats about Snowdays and its participants.
 
 ### External section
-![Admin List](https://www.snowdays.it/public/screenshots/admin.list.png?static=true)
+![External section](https://www.snowdays.it/public/screenshots/admin.list.png?static=true)
+Here contact people can update their profiles, set a master password, manually insert basic information about their fellow students and can share a unique URL with a hashed and encrypted token to each of them. They'll be able to complete their own registration once they receive the URL and they insert the correct master password. This is a compulsory step since they do not have a linked **user** profile.
 
 ### Participant section
 
